@@ -1,13 +1,10 @@
 {
-  "name": "@shelf-widgets/stocks",
+  "name": "@beneubank/shelf-widget-stocks",
   "version": "1.0.0",
-  "description": "Live stock ticker prices and changes",
+  "description": "Stocks widget for Shelf - real-time stock prices",
   "main": "src/index.jsx",
-  "files": ["src"],
-  "keywords": ["shelf", "shelf-widget", "stocks"],
-  "author": "Ben Eubank",
-  "license": "MIT",
   "peerDependencies": {
     "react": ">=18"
-  }
+  },
+  "license": "MIT"
 }
